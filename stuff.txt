@@ -1,0 +1,2 @@
+Hello! This is stuff.txt, created on the GitHub website.
+I will edit this file in the terminal.
