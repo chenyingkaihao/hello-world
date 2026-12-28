@@ -1,2 +1,5 @@
 # hello-world
-Hello World repository for Lab 05 GitHub 101
+
+Hello World! This is my first repository on GitHub.
+
+This README was edited on the readme-edits branch for the GitHub 101 lab.
